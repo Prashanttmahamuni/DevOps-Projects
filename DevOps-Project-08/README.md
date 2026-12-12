@@ -14,7 +14,7 @@ This project provisions an **EKS cluster** on AWS and deploys the **Super Mario 
 - ✅ **Terraform Infrastructure as Code** (v1.8+).  
 - ✅ **Kubernetes Deployment & Service** with best practices
 - ✅ **AWS S3 Backend** for Terraform state management
-- ✅ **IAM roles & policies** with least-privilege access
+- ✅ **IAM roles & policies** with least-privilege access 
 - ✅ **CloudWatch logging** and monitoring
 - ✅ **Horizontal Pod Autoscaling** for automatic scaling
 - ✅ **Network policies** for enhanced security
